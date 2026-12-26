@@ -1,0 +1,32 @@
+export interface productDetails {
+    productName: string;
+    productPrice: string;
+    
+}
+
+export const products : productDetails[] = [
+    {
+    productName: 'Sauce Labs Backpack',
+    productPrice: '$29.99'
+},
+{
+    productName: 'Sauce Labs Bike Light',
+    productPrice: '$9.99'
+},
+{
+    productName: 'Sauce Labs Bolt T-Shirt',
+    productPrice: '$15.99'
+},
+{
+    productName: 'Sauce Labs Fleece Jacket',
+    productPrice: '$49.99'
+},
+{
+    productName: 'Sauce Labs Onesie',
+    productPrice: '$7.99'
+},
+{
+    productName: 'Test.allTheThings() T-Shirt (Red)',
+    productPrice: '$15.99'
+}];
+
